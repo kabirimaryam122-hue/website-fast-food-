@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فودلاور - تازه‌ترین طعم‌ها را تجربه کنید</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- منو -->
+    <div class="menu">
+      <nav>
+        <input type="checkbox" id="check" />
+        <label for="check" class="checkbtn">
+          <ion-icon name="grid-outline"></ion-icon>
+        </label>
+
+        <label class="logo">فودلاور 🍕</label>
+
+        <ul>
+          <li><a href="#hero-section" class="active">خانه</a></li>
+          <li><a href="#about">درباره ما</a></li>
+          <li><a href="#menu">منو</a></li>
+          <li><a href="#testimonial">نظرات</a></li>
+          <li><a href="#app">دانلود اپ</a></li>
+        </ul>
+      </nav>
+    </div>
+    <!-- پایان منو -->
+
+    <!-- بخش اصلی -->
+    <div class="section flex" id="hero-section">
+      <div class="text">
+        <h1 class="primary">
+          این فقط غذا نیست، <br />
+          یک <span>تجربه فراموش‌نشدنی</span>  است
+        </h1>
+
+        <p class="tertiary">
+          با فودلاور، لذیذترین غذاها را درب منزل تحویل بگیرید! از بهترین رستوران‌های شهر سفارش دهید و در کمترین زمان ممکن، غذای تازه و داغ را میل کنید.
+        </p>
+
+        <a href="#menu" class="btn">مشاهده منو</a>
+        <h1 class="primary">
+        تماس با ما:  09901233097
+        </h1>
+      </div>
+      <div class="visual">
+        <img style="margin-left: 160px; height: 580px; border-radius: 50%;" src="https://i.pinimg.com/736x/c3/15/f2/c315f238994440a1342f971546a2ce71.jpg" alt="غذای خوشمزه" />
+      </div>
+    </div>
+    <!-- پایان بخش اصلی -->
+
+    <!-- نحوه کار -->
+    <div class="section" id="how-it-works">
+      <h2 class="secondary">خدمات ما</h2>
+
+      <div class="container flex">
+        <div class="box">
+          <h3>سفارش آسان</h3>
+          <ion-icon name="timer-outline"></ion-icon>
+          <p>
+            تنها در ۳۰ ثانیه غذای مورد علاقه خود را از بین صدها رستوران انتخاب کنید
+          </p>
+        </div>
+
+        <div class="box active">
+          <h3>بهترین کیفیت</h3>
+          <ion-icon name="trophy-outline"></ion-icon>
+          <p>
+            تضمین کیفیت و تازگی مواد اولیه با استانداردهای بین‌المللی
+          </p>
+        </div>
+
+        <div class="box">
+          <h3>تحویل سریع</h3>
+          <ion-icon name="checkmark-done-circle-outline"></ion-icon>
+          <p>
+            تحویل در کمتر از ۳۰ دقیقه در سراسر شهر توسط پیک‌های متخصص
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- پایان نحوه کار -->
+
+    <!-- درباره ما -->
+    <div class="section" id="about">
+      <div class="container flex">
+        <div class="visual">
+          <img src="https://raw.githubusercontent.com/programmercloud/foodlover/main/img/about.png" alt="درباره فودلاور" />
+        </div>
+        <div class="text">
+          <div class="secondary">درباره رستوران ما</div>
+          <h2 class="primary">+۱۵۰</h2>
+
+          <h3 class="tertiary">غذای لذیذ مختلف</h3>
+
+          <p>
+            فودلاور با بیش از ۱۰ سال تجربه در زمینه تهیه و توزیع غذا، همیشه کیفیت را اولویت اول خود قرار داده است. ما با بهترین آشپزهای ایران و جهان همکاری می‌کنیم تا هر بار تجربه‌ای جدید و به یاد ماندنی برای شما خلق کنیم.
+          </p>
+
+          <a href="#menu" class="btn">مشاهده منو</a>
+        </div>
+      </div>
+    </div>
+    <!-- پایان درباره ما -->
+
+    <!-- منو رستوران -->
+    <div class="section" id="menu">
+      <div class="container">
+        <ul class="category">
+          <li class="active">همه</li>
+          <li>بریانی</li>
+          <li>مرغ</li>
+          <li>پیتزا</li>
+          <li>برگر</li>
+          <li>پاستا</li>
+        </ul>
+
+        <!-- قسمت جستجو -->
+        <div class="search-container">
+          <div class="search-box">
+            <ion-icon name="search-outline" class="search-icon"></ion-icon>
+            <input type="text" id="search-input" placeholder="جستجو در منو... (مثلاً: نودل، استیک، سالاد)" />
+            <button class="search-btn" onclick="searchMenu()">جستجو</button>
+          </div>
+          <div class="search-results-info" id="search-results-info"></div>
+        </div>
+
+        <div class="container">
+          <div class="restaurant-menu" id="menu-container">
+            <div class="menu-item" data-category="چینی" data-name="نودل چینی تند">
+              <img src="https://raw.githubusercontent.com/programmercloud/foodlover/main/img/menu-1.jpg" alt="نودل چینی" />
+
+              <div class="title">رستوران شرقی | چینی و تایلندی</div>
+
+              <div class="location">تهران، ایران</div>
+
+              <div class="order flex">
+                <div class="price">۲۹۰,۰۰۰ تومان</div>
+                <a href="#" class="btn btn-menu" onclick="addToCart('نودل چینی تند', 290000, 'https://raw.githubusercontent.com/programmercloud/foodlover/main/img/menu-1.jpg')">سفارش</a>
+              </div>
+            </div>
+
+            <div class="menu-item" data-category="فست فود" data-name="مرغ سوخاری تند">
+              <img src="https://raw.githubusercontent.com/programmercloud/foodlover/main/img/menu-2.jpg" alt="مرغ سوخاری" />
+
+              <div class="title">رستوران فست فود | آمریکایی</div>
+
+              <div class="location">تهران، ایران</div>
+
+              <div class="order flex">
+                <div class="price">۲۲۰,۰۰۰ تومان</div>
+                <a href="#" class="btn btn-menu" onclick="addToCart('مرغ سوخاری تند', 220000, 'https://raw.githubusercontent.com/programmercloud/foodlover/main/img/menu-2.jpg')">سفارش</a>
+              </div>
+            </div>
+
+            <div class="menu-item" data-category="چینی" data-name="برنج سرخ شده سبزیجات">
+              <img src="https://raw.githubusercontent.com/programmercloud/foodlover/main/img/menu-3.jpg" alt="برنج سرخ شده" />
+
+              <div class="title">رستوران آسیایی | چینی</div>
+
+              <div class="location">تهران، ایران</div>
+
+              <div class="order flex">
+                <div class="price">۱۸۰,۰۰۰ تومان</div>
+                <a href="#" class="btn btn-menu" onclick="addToCart('برنج سرخ شده سبزیجات', 180000, 'https://raw.githubusercontent.com/programmercloud/foodlover/main/img/menu-3.jpg')">سفارش</a>
+              </div>
+            </div>
+
+            <div class="menu-item" data-category="فرنگی" data-name="استیک گوشت با سس قارچ">
+              <img src="https://raw.githubusercontent.com/programmercloud/foodlover/main/img/menu-4.jpg" alt="استیک گوشت" />
+
+              <div class="title">رستوران بین‌المللی | فرنگی</div>
+
+              <div class="location">تهران، ایران</div>
+
+              <div class="order flex">
+                <div class="price">۴۵۰,۰۰۰ تومان</div>
+                <a href="#" class="btn btn-menu" onclick="addToCart('استیک گوشت با سس قارچ', 450000, 'https://raw.githubusercontent.com/programmercloud/foodlover/main/img/menu-4.jpg')">سفارش</a>
+              </div>
+            </div>
+
+            <div class="menu-item" data-category="دریایی" data-name="پلاتر غذای دریایی">
+              <img src="https://raw.githubusercontent.com/programmercloud/foodlover/main/img/menu-5.jpg" alt="غذای دریایی" />
+
+              <div class="title">رستوران ایتالیایی | مدیترانه‌ای</div>
+
+              <div class="location">تهران، ایران</div>
+
+              <div class="order flex">
+                <div class="price">۳۸۰,۰۰۰ تومان</div>
+                <a href="#" class="btn btn-menu" onclick="addToCart('پلاتر غذای دریایی', 380000, 'https://raw.githubusercontent.com/programmercloud/foodlover/main/img/menu-5.jpg')">سفارش</a>
+              </div>
+            </div>
+
+            <div class="menu-item" data-category="سالم" data-name="سالاد سبزیجات تازه">
+              <img src="https://raw.githubusercontent.com/programmercloud/foodlover/main/img/menu-6.jpg" alt="سالاد سبزیجات" />
+
+              <div class="title">رستوران گیاهی | سالم</div>
+
+              <div class="location">تهران، ایران</div>
+
+              <div class="order flex">
+                <div class="price">۱۲۰,۰۰۰ تومان</div>
+                <a href="#" class="btn btn-menu" onclick="addToCart('سالاد سبزیجات تازه', 120000, 'https://raw.githubusercontent.com/programmercloud/foodlover/main/img/menu-6.jpg')">سفارش</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- پایان منو رستوران -->
+
+    <!-- نظرات مشتریان -->
+    <div class="section" id="testimonial">
+      <div class="container flex">
+        <div class="text">
+          <h2 class="secondary">نظرات مشتریان درباره فودلاور</h2>
+          <p>
+            "فودلاور زندگی من رو متحول کرد! به عنوان کسی که وقت آشپزی ندارم، حالا می‌تونم هر روز غذای تازه و سالم از بهترین رستوران‌ها رو امتحان کنم. کیفیت غذاها و سرعت تحویل واقعاً فوق‌العاده است."
+          </p>
+
+          <div class="user flex">
+            <img src="https://raw.githubusercontent.com/programmercloud/foodlover/main/img/client.jpg" alt="مریم محمدی" />
+
+            <div class="name">
+              <div class="title">مریم محمدی</div>
+              <div class="location">تهران، ایران</div>
+            </div>
+          </div>
+        </div>
+        <div class="visual">
+          <img src="https://raw.githubusercontent.com/programmercloud/foodlover/main/img/testimonial.png" alt="نظرات مشتریان" />
+        </div>
+      </div>
+    </div>
+    <!-- پایان نظرات مشتریان -->
+
+    <!-- سوالات متداول -->
+    <div class="section" id="faq">
+      <h2 class="secondary">سوالات متداول</h2>
+
+      <div class="faq">
+        <details>
+          <summary>اگر غذای اشتباه تحویل بگیرم چه کار کنم؟</summary>
+          <div class="content">
+            <p>
+              نگران نباشید! در صورت دریافت غذای اشتباه، بلافاصله با پشتیبانی ما تماس بگیرید. ما در کمتر از ۳۰ دقیقه غذای صحیح را به صورت رایگان برای شما ارسال می‌کنیم.
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>زمان تحویل غذا چقدر است؟</summary>
+          <div class="content">
+            <p>
+              معمولاً بین ۲۵ تا ۴۵ دقیقه، بسته به موقعیت مکانی شما و ترافیک. ما همیشه سعی می‌کنیم در کوتاه‌ترین زمان ممکن غذای شما را تحویل دهیم.
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>آیا امکان پرداخت درب منزل وجود دارد؟</summary>
+          <div class="content">
+            <p>
+              بله، شما می‌توانید هم به صورت آنلاین پرداخت کنید و هم در هنگام تحویل غذا، مبلغ را به صورت نقدی یا کارتخوان به پیک پرداخت نمایید.
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>چگونه از کیفیت غذاها مطمئن شوم؟</summary>
+          <div class="content">
+            <p>
+              تمام رستوران‌های همکار با ما دارای گواهی سلامت هستند و مواد اولیه آنها به طور مرتب کنترل می‌شود. همچنین نظرات سایر مشتریان می‌تواند به شما در انتخاب کمک کند.
+            </p>
+          </div>
+        </details>
+      </div>
+    </div>
+    <!-- پایان سوالات متداول -->
+
+    <!-- اپلیکیشن -->
+    <div class="section" id="app">
+      <div class="container flex">
+        <div class="visual">
+          <img src="https://raw.githubusercontent.com/programmercloud/foodlover/main/img/app.png" alt="اپلیکیشن فودلاور" />
+        </div>
+
+        <div class="text">
+          <h2 class="secondary">اپلیکیشن فودلاور را دانلود کنید</h2>
+          <p>
+            با اپلیکیشن فودلاور، تجربه‌ای سریع‌تر و راحت‌تر داشته باشید! از تخفیف‌های ویژه کاربران اپلیکیشن بهره‌مند شوید، سفارش‌های خود را مدیریت کنید و از نوتیفیکیشن‌های ویژه ما با خبر شوید.
+          </p>
+
+          <div class="download flex">
+            <div class="app-store">
+              <ion-icon name="logo-google-playstore"></ion-icon>
+              <p>
+                دانلود از <br />
+                <span>گوگل پلی</span>
+              </p>
+            </div>
+
+            <div class="app-store">
+              <ion-icon name="logo-apple"></ion-icon>
+              <p>
+                دانلود از <br />
+                <span>اپ استور</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- پایان اپلیکیشن -->
+
+    <!-- فوتر -->
+    <div class="footer">
+      <div class="container flex">
+        <div class="footer-about">
+          <h2>درباره ما</h2>
+          <p>
+            فودلاور با هدف ارائه بهترین تجربه سفارش غذا آنلاین تأسیس شده است. ما با بیش از ۲۰۰ رستوران برتر همکاری می‌کنیم و روزانه به هزاران مشتری رضایتمند خدمات ارائه می‌دهیم.
+          </p>
+        </div>
+
+        <div class="footer-category">
+          <h2>منو ما</h2>
+
+          <ul>
+            <li>بریانی</li>
+            <li>مرغ</li>
+            <li>پیتزا</li>
+            <li>برگر</li>
+            <li>پاستا</li>
+          </ul>
+        </div>
+
+        <div class="quick-links">
+          <h2>لینک‌های سریع</h2>
+
+          <ul>
+            <li>درباره ما</li>
+            <li>تماس با ما</li>
+            <li>منو</li>
+            <li>سفارش</li>
+            <li>خدمات</li>
+          </ul>
+        </div>
+
+        <div class="get-in-touch">
+          <h2>ارتباط با ما</h2>
+          <ul>
+            <li>حساب کاربری</li>
+            <li>پشتیبانی</li>
+            <li>نظرات</li>
+            <li>پیشنهادات</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <p>تمامی حقوق محفوظ است &copy; ۱۴۰۲ - فودلاور</p>
+      </div>
+    </div>
+    <!-- پایان فوتر -->
+
+    <!-- سبد خرید -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+      <div class="cart-header">
+        <h2>🛒 سبد خرید شما</h2>
+        <button class="close-cart" id="close-cart">&times;</button>
+      </div>
+      <div class="cart-items" id="cart-items">
+        <div class="empty-cart">
+          <ion-icon name="cart-outline"></ion-icon>
+          <p>سبد خرید شما خالی است</p>
+        </div>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <strong>مجموع: <span id="cart-total">۰ تومان</span></strong>
+        </div>
+        <button class="btn checkout-btn">تکمیل سفارش</button>
+      </div>
+    </div>
+
+    <!-- آیکون سبد خرید -->
+    <div class="cart-icon" id="cart-icon">
+      <ion-icon name="cart-outline"></ion-icon>
+      <span class="cart-count" id="cart-count">۰</span>
+    </div>
+
+    <!-- نوتیفیکیشن -->
+    <div class="toast" id="toast"></div>
+    
+    <!-- دکمه یوتیوب -->
+   
+     <a  href="https://www.youtube.com/watch?v=G6jkqDqTYo0" class="youtube" target="_blank">
+      <p ><img src="data:image/png;base64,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" style="width: 30px; height: 30px;"></style></p>
+    </a>
+
+     <a style="" href="https://www.youtube.com/watch?v=G6jkqDqTYo0" class="youtube" target="_blank">
+      <p ><img src="data:image/jpeg;base64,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" style="width: 30px; height: 30px;"></style></p>
+    </a>
+
+    <!-- Ion Icons Js -->
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.js"
+    ></script>
+    
+    <!-- جاوااسکریپت سفارشی -->
+    <script>
+      // عملکرد سبد خرید
+      let cart = [];
+      let total = 0;
+
+      const cartIcon = document.getElementById('cart-icon');
+      const cartSidebar = document.getElementById('cart-sidebar');
+      const cartOverlay = document.getElementById('cart-overlay');
+      const closeCart = document.getElementById('close-cart');
+      const cartItems = document.getElementById('cart-items');
+      const cartTotal = document.getElementById('cart-total');
+      const cartCount = document.getElementById('cart-count');
+      const toast = document.getElementById('toast');
+
+      // باز کردن سبد خرید
+      cartIcon.addEventListener('click', () => {
+        cartSidebar.classList.add('active');
+        cartOverlay.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      });
+
+      // بستن سبد خرید
+      closeCart.addEventListener('click', closeCartSidebar);
+      cartOverlay.addEventListener('click', closeCartSidebar);
+
+      function closeCartSidebar() {
+        cartSidebar.classList.remove('active');
+        cartOverlay.classList.remove('active');
+        document.body.style.overflow = 'auto';
+      }
+
+      // افزودن به سبد خرید
+      function addToCart(name, price, image) {
+        const existingItem = cart.find(item => item.name === name);
+        
+        if (existingItem) {
+          existingItem.quantity += 1;
+        } else {
+          cart.push({
+            name: name,
+            price: price,
+            image: image,
+            quantity: 1
+          });
+        }
+        
+        updateCart();
+        showToast(`"${name}" به سبد خرید اضافه شد! 🎉`);
+        
+        // باز کردن خودکار سبد خرید هنگام افزودن اولین آیتم
+        if (cart.length === 1) {
+          setTimeout(() => {
+            cartSidebar.classList.add('active');
+            cartOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+          }, 500);
+        }
+      }
+
+      // حذف از سبد خرید
+      function removeFromCart(name) {
+        cart = cart.filter(item => item.name !== name);
+        updateCart();
+        showToast('آیتم از سبد خرید حذف شد ❌');
+      }
+
+      // به‌روزرسانی تعداد
+      function updateQuantity(name, change) {
+        const item = cart.find(item => item.name === name);
+        if (item) {
+          item.quantity += change;
+          if (item.quantity <= 0) {
+            removeFromCart(name);
+          } else {
+            updateCart();
+          }
+        }
+      }
+
+      // به‌روزرسانی نمایش سبد خرید
+      function updateCart() {
+        cartItems.innerHTML = '';
+        total = 0;
+        
+        if (cart.length === 0) {
+          cartItems.innerHTML = `
+            <div class="empty-cart">
+              <ion-icon name="cart-outline"></ion-icon>
+              <p>سبد خرید شما خالی است</p>
+            </div>
+          `;
+        } else {
+          cart.forEach(item => {
+            const itemTotal = item.price * item.quantity;
+            total += itemTotal;
+            
+            const cartItemElement = document.createElement('div');
+            cartItemElement.className = 'cart-item';
+            cartItemElement.innerHTML = `
+              <img src="${item.image}" alt="${item.name}" class="cart-item-image">
+              <div class="cart-item-details">
+                <div class="cart-item-name">${item.name}</div>
+                <div class="cart-item-price">${formatPrice(item.price)} تومان</div>
+                <div class="cart-item-controls">
+                  <button class="quantity-btn" onclick="updateQuantity('${item.name}', -1)">−</button>
+                  <span class="quantity">${item.quantity}</span>
+                  <button class="quantity-btn" onclick="updateQuantity('${item.name}', 1)">+</button>
+                </div>
+              </div>
+              <button class="cart-item-remove" onclick="removeFromCart('${item.name}')">
+                <ion-icon name="trash-outline"></ion-icon>
+              </button>
+            `;
+            cartItems.appendChild(cartItemElement);
+          });
+        }
+        
+        cartTotal.textContent = `${formatPrice(total)} تومان`;
+        cartCount.textContent = cart.reduce((sum, item) => sum + item.quantity, 0);
+      }
+
+      // فرمت قیمت به صورت فارسی
+      function formatPrice(price) {
+        return new Intl.NumberFormat('fa-IR').format(price);
+      }
+
+      // نوتیفیکیشن
+      function showToast(message) {
+        toast.textContent = message;
+        toast.classList.add('show');
+        
+        setTimeout(() => {
+          toast.classList.remove('show');
+        }, 3000);
+      }
+
+      // دکمه تکمیل سفارش
+      document.querySelector('.checkout-btn').addEventListener('click', () => {
+        if (cart.length === 0) {
+          showToast('سبد خرید شما خالی است 🛒');
+          return;
+        }
+        showToast('سفارش شما با موفقیت ثبت شد! ✅');
+        cart = [];
+        updateCart();
+        closeCartSidebar();
+      });
+
+      // عملکرد جستجو
+      function searchMenu() {
+        const searchInput = document.getElementById('search-input');
+        const searchTerm = searchInput.value.trim().toLowerCase();
+        const menuItems = document.querySelectorAll('.menu-item');
+        const resultsInfo = document.getElementById('search-results-info');
+        
+        let visibleCount = 0;
+        
+        menuItems.forEach(item => {
+            const itemName = item.getAttribute('data-name').toLowerCase();
+            const itemCategory = item.getAttribute('data-category').toLowerCase();
+            const itemTitle = item.querySelector('.title').textContent.toLowerCase();
+            
+            if (searchTerm === '' || 
+                itemName.includes(searchTerm) || 
+                itemCategory.includes(searchTerm) || 
+                itemTitle.includes(searchTerm)) {
+                item.classList.remove('hidden');
+                item.classList.add('visible');
+                visibleCount++;
+            } else {
+                item.classList.add('hidden');
+                item.classList.remove('visible');
+            }
+        });
+        
+        // نمایش اطلاعات نتایج
+        if (searchTerm === '') {
+            resultsInfo.textContent = '';
+        } else if (visibleCount === 0) {
+            resultsInfo.innerHTML = `<span style="color: #ff4757;">❌ هیچ محصولی با "${searchTerm}" یافت نشد</span>`;
+        } else {
+            resultsInfo.innerHTML = `<span style="color: var(--clr-primary);">✅ ${visibleCount} محصول یافت شد</span>`;
+        }
+      }
+
+      // جستجوی لحظه‌ای
+      document.getElementById('search-input').addEventListener('input', function() {
+          if (this.value.length > 2 || this.value.length === 0) {
+              searchMenu();
+          }
+      });
+
+      // جستجو با دکمه انتر
+      document.getElementById('search-input').addEventListener('keypress', function(e) {
+          if (e.key === 'Enter') {
+              searchMenu();
+          }
+      });
+
+      // فیلتر دسته‌بندی‌ها
+      document.querySelectorAll('.category li').forEach(category => {
+          category.addEventListener('click', function() {
+              // حذف کلاس active از همه
+              document.querySelectorAll('.category li').forEach(li => {
+                  li.classList.remove('active');
+              });
+              
+              // اضافه کردن کلاس active به دسته انتخاب شده
+              this.classList.add('active');
+              
+              const categoryName = this.textContent.trim();
+              const menuItems = document.querySelectorAll('.menu-item');
+              const resultsInfo = document.getElementById('search-results-info');
+              
+              let visibleCount = 0;
+              
+              menuItems.forEach(item => {
+                  if (categoryName === 'همه') {
+                      item.classList.remove('hidden');
+                      item.classList.add('visible');
+                      visibleCount++;
+                  } else {
+                      const itemCategory = item.getAttribute('data-category');
+                      if (itemCategory === categoryName) {
+                          item.classList.remove('hidden');
+                          item.classList.add('visible');
+                          visibleCount++;
+                      } else {
+                          item.classList.add('hidden');
+                          item.classList.remove('visible');
+                      }
+                  }
+              });
+              
+              // پاک کردن جستجو
+              document.getElementById('search-input').value = '';
+              
+              if (categoryName === 'همه') {
+                  resultsInfo.textContent = '';
+              } else {
+                  resultsInfo.innerHTML = `<span style="color: var(--clr-primary);">📁 نمایش دسته: ${categoryName} (${visibleCount} محصول)</span>`;
+              }
+          });
+      });
+
+      // مقداردهی اولیه
+      document.addEventListener('DOMContentLoaded', function() {
+          updateCart();
+          
+          // اطمینان از اینکه همه آیتم‌ها در ابتدا قابل مشاهده هستند
+          document.querySelectorAll('.menu-item').forEach(item => {
+              item.classList.add('visible');
+          });
+      });
+    </script>
+  </body>
+</html>
